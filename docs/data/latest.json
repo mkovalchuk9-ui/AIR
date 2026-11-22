@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-11-21T19:54:50.367520+00:00",
+  "generatedAt": "2026-11-22T20:05:51.828688+00:00",
   "marketScope": "US",
-  "count": 0,
-  "artists": []
+  "count": 2,
+  "artists": [
+    {
+      "handle": "drumeoofficial",
+      "displayName": "Drumeo",
+      "videoUrl": "https://www.tiktok.com/@drumeoofficial/video/7710663664939928850",
+      "caption": "The Strange History Behind U2\u2019s Most Iconic Drum Beat Pt. 2. In 1983, U2 releases \u201cSunday Bloody Sunday,\u201d and Larry Mullen Jr. creates one of the most recognizable drum parts in rock history. For decades, the song\u2019s opening drums have been instantly recognizable. But what makes Larry\u2019s playing so unusual is that he completely abandons the traditional rock backbeat. Instead, he draws on something from his past: two years playing in a military-style fife-and-drum band. That marching influence, combined with an unconventional snare pattern, helped create a drum part that sounds unlike almost anything else in rock. So how did a military marching background become the driving force behind one of U2\u2019s biggest songs? In this video, we trace the story of \u201cSunday Bloody Sunday\u201d from The Edge\u2019s original idea and the political message behind the song, through Larry\u2019s early drumming influences and his time in the Artane Boys Band, to the unconventional approach that made the drum part his own. We\u2019ll break down what makes the groove so unique: the pickup on the \u201c&\u201d of 4, the alternating sixteenth notes between the snare and hi-hats, and the steady quarter-note kick that gives the song its marching momentum. We\u2019ll also explore how producer Steve Lillywhite captured Larry\u2019s drums in a stairwell to create that iconic drum sound. And we\u2019ll show you how to play it on the kit, and why Larry Mullen Jr.\u2019s drum part remains one of the most iconic in rock history more than 40 years later.\u2028\u2028#drumeo #u2 #sundaybloodysunday #larrymullenjr #rock",
+      "views": 76900,
+      "baselineAvg": 18100.0,
+      "multiple": 4.25,
+      "genre": "rock",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 1,
+      "followerCount": null
+    },
+    {
+      "handle": "josieedwardsmusic",
+      "displayName": "Josie Edwards",
+      "videoUrl": "https://www.tiktok.com/@josieedwardsmusic/video/7709617223379291406",
+      "caption": "ITS FINE IM OKAYYY #originalsong #singersongwriter",
+      "views": 78500,
+      "baselineAvg": 40300.0,
+      "multiple": 1.95,
+      "genre": "singer songwriter",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 3,
+      "followerCount": null
+    }
+  ]
 }
