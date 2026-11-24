@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-11-24T00:31:57.773008+00:00",
+  "generatedAt": "2026-11-24T22:53:33.773435+00:00",
   "marketScope": "US",
-  "count": 0,
-  "artists": []
+  "count": 1,
+  "artists": [
+    {
+      "handle": "giodaralovesongs",
+      "displayName": "giodarahq",
+      "videoUrl": "https://www.tiktok.com/@giodaralovesongs/video/7711508228265217312",
+      "caption": "You could change my life \ud83e\udd79 #folkmusic #independentartist #originalsong #noahkahan #mumfordandsons",
+      "views": 171400,
+      "baselineAvg": 45689.5,
+      "multiple": 3.75,
+      "genre": "folk",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 0,
+      "followerCount": null
+    }
+  ]
 }
