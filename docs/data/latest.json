@@ -1,20 +1,48 @@
 {
-  "generatedAt": "2026-11-27T21:47:11.182922+00:00",
+  "generatedAt": "2026-11-28T20:42:13.712911+00:00",
   "marketScope": "US",
-  "count": 1,
+  "count": 3,
   "artists": [
+    {
+      "handle": "sofiacamara",
+      "displayName": "Sofia Camara",
+      "videoUrl": "https://www.tiktok.com/@sofiacamara/video/7712959342319815942",
+      "caption": "Calling this one \u201c then go \u201c \ud83d\ude2d #singer #singing #originalsong #singersongwriter #fyp",
+      "views": 57700,
+      "baselineAvg": 19980.0,
+      "multiple": 2.89,
+      "genre": "singer songwriter",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 0,
+      "followerCount": null
+    },
+    {
+      "handle": "rosiesmusic",
+      "displayName": "Rosie Charles",
+      "videoUrl": "https://www.tiktok.com/@rosiesmusic/video/7711429682369023254",
+      "caption": "sometimes you just gotta trust the process\ud83e\udd29\ud83d\udc8b#smallartist #singersongwriter #newartist #originalsong #fyp",
+      "views": 25000,
+      "baselineAvg": 12575.0,
+      "multiple": 1.99,
+      "genre": "singer songwriter",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 5,
+      "followerCount": null
+    },
     {
       "handle": "shelly_singing",
       "displayName": "SHELLY",
       "videoUrl": "https://www.tiktok.com/@shelly_singing/video/7711839509314342177",
       "caption": "wanted this - original #originalmusic #jazz #singersongwriter #singing #fyp",
-      "views": 371100,
-      "baselineAvg": 182914.3,
-      "multiple": 2.03,
+      "views": 389700,
+      "baselineAvg": 206437.5,
+      "multiple": 1.89,
       "genre": "singer songwriter",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 3,
+      "postedDaysAgo": 4,
       "followerCount": null
     }
   ]
