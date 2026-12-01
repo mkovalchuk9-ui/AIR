@@ -1,34 +1,20 @@
 {
-  "generatedAt": "2026-11-29T21:05:15.084083+00:00",
+  "generatedAt": "2026-12-01T03:24:54.145588+00:00",
   "marketScope": "US",
-  "count": 2,
+  "count": 1,
   "artists": [
     {
       "handle": "evilapsalar",
       "displayName": "Apsalar",
-      "videoUrl": "https://www.tiktok.com/@evilapsalar/video/7713351255090810143",
+      "videoUrl": "https://www.tiktok.com/@evilapsalar/video/7713628185564318989",
       "caption": "Hunting For Morels by Apsalar #indiefolk #folkartist #independentmusic #singersongwriter #originalmusic",
-      "views": 65600,
-      "baselineAvg": 17417.7,
-      "multiple": 3.77,
+      "views": 304500,
+      "baselineAvg": 24300.9,
+      "multiple": 12.53,
       "genre": "folk",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 0,
-      "followerCount": null
-    },
-    {
-      "handle": "shelly_singing",
-      "displayName": "SHELLY",
-      "videoUrl": "https://www.tiktok.com/@shelly_singing/video/7711839509314342177",
-      "caption": "wanted this - original #originalmusic #jazz #singersongwriter #singing #fyp",
-      "views": 412900,
-      "baselineAvg": 226800.0,
-      "multiple": 1.82,
-      "genre": "singer songwriter",
-      "market": "US",
-      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 5,
+      "postedDaysAgo": 1,
       "followerCount": null
     }
   ]
