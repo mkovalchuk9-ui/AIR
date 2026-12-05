@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-04T21:19:34.768594+00:00",
+  "generatedAt": "2026-12-05T21:04:57.758844+00:00",
   "marketScope": "US",
-  "count": 0,
-  "artists": []
+  "count": 1,
+  "artists": [
+    {
+      "handle": "itsnaomipierre",
+      "displayName": "itsnaomipierre",
+      "videoUrl": "https://www.tiktok.com/@itsnaomipierre/video/7715531335216991502",
+      "caption": "hi!! i\u2019m naomi pierre!! i\u2019m writing songs out of my apartment in brooklyn abt my love life, i hope you stay and join me on this journey!  #singersongwriter #originalsong #heartbreak",
+      "views": 15800,
+      "baselineAvg": 8646.0,
+      "multiple": 1.83,
+      "genre": "singer songwriter",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 1,
+      "followerCount": null
+    }
+  ]
 }
