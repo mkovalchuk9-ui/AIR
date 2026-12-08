@@ -1,62 +1,20 @@
 {
-  "generatedAt": "2026-12-06T21:03:53.011474+00:00",
+  "generatedAt": "2026-12-08T02:44:48.136527+00:00",
   "marketScope": "US",
-  "count": 4,
+  "count": 1,
   "artists": [
-    {
-      "handle": "evilapsalar",
-      "displayName": "Apsalar",
-      "videoUrl": "https://www.tiktok.com/@evilapsalar/video/7715911975305317646",
-      "caption": "Christmas Time (Again) by Apsalar #christmasmusic #christmassong #indiefolk #originalmusic #independentartist",
-      "views": 242700,
-      "baselineAvg": 50482.4,
-      "multiple": 4.81,
-      "genre": "folk",
-      "market": "US",
-      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 1,
-      "followerCount": null
-    },
-    {
-      "handle": "itsnaomipierre",
-      "displayName": "itsnaomipierre",
-      "videoUrl": "https://www.tiktok.com/@itsnaomipierre/video/7716053023268637966",
-      "caption": "hi!! i\u2019m naomi pierre! a 19 year old singer song writer from brooklyn tryna reach 1million by the new year ! would love ur help!  #singersongwriter #originalsong #relat #relationshipdrama #heartbreak",
-      "views": 44700,
-      "baselineAvg": 12223.0,
-      "multiple": 3.66,
-      "genre": "singer songwriter",
-      "market": "US",
-      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 0,
-      "followerCount": null
-    },
     {
       "handle": "samuel_newman",
       "displayName": "Samuel Newman",
       "videoUrl": "https://www.tiktok.com/@samuel_newman/video/7715873072019934486",
       "caption": "so many new people here after the last few videos!! thanks for all the love! here\u2019s another song of mine called \u2018Out of the Blue\u2019 - hope you enjoy \u2764\ufe0f #newmusic #originalsong #singersongwriter #newartist #folk",
-      "views": 21900,
-      "baselineAvg": 7211.0,
-      "multiple": 3.04,
+      "views": 24000,
+      "baselineAvg": 10883.2,
+      "multiple": 2.21,
       "genre": "folk",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 1,
-      "followerCount": null
-    },
-    {
-      "handle": "mikeleonmusic",
-      "displayName": "Mike Leon",
-      "videoUrl": "https://www.tiktok.com/@mikeleonmusic/video/7716162511380270343",
-      "caption": "Song: \u2018hey boy\u2019 lmk if you like it? Hi I\u2019m Canadian artist Mike Leon and you\u2019re listening to my song hey boy. Its a country/folk song about trying to stay positive\u2026 ##countrymusic##indiefolk##singersongwriter##originalsong##spotify",
-      "views": 50300,
-      "baselineAvg": 23000.0,
-      "multiple": 2.19,
-      "genre": "singer songwriter",
-      "market": "US",
-      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 0,
+      "postedDaysAgo": 2,
       "followerCount": null
     }
   ]
