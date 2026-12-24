@@ -1,34 +1,20 @@
 {
-  "generatedAt": "2026-12-23T19:26:22.386304+00:00",
+  "generatedAt": "2026-12-24T19:21:40.321439+00:00",
   "marketScope": "US",
-  "count": 3,
+  "count": 2,
   "artists": [
     {
-      "handle": "hayleysakkara2",
-      "displayName": "Hayley Sakkara",
-      "videoUrl": "https://www.tiktok.com/@hayleysakkara2/video/7720490987297983775",
-      "caption": "Follow along if you like the song:) my newest song \u2018becoming\u2019 by Hayley Sakkara is out everywhere now and I also have other songs you should check out as well <3 #fyp #2000s #foryoupage #fyp\u30b7\u309aviral #alternative",
-      "views": 461100,
-      "baselineAvg": 100040.0,
-      "multiple": 4.61,
-      "genre": "alternative",
+      "handle": "kkklmk678",
+      "displayName": "kkklmk678",
+      "videoUrl": "https://www.tiktok.com/@kkklmk678/video/7722440059156303134",
+      "caption": "\ud83c\udfb8 Sweet - Love Is Like Oxygen (1978) | Written During Band Turmoil. Oxygen as a Metaphor for Love. The Pinnacle of 1970s Glam Rock. Facing internal division and personal struggles in 1977, Sweet crafted an ambitious 8-minute progressive rock masterpiece blending hard-rock riffs with lush synth arrangements. Comparing love to the essential air we breathe, Brian Connolly\u2019s emotional vocals delivered a unforgettable performance despite his declining health. It became an international Top 10 smash in both the US and UK, standing as the classic original lineup\u2019s ultimate musical legacy. \u26a0\ufe0f This video is created for educational and storytelling purposes. #Sweet #LoveIsLikeOxygen #AndyScott #BrianConnolly #GlamRock",
+      "views": 38500,
+      "baselineAvg": 5500.0,
+      "multiple": 7.0,
+      "genre": "rock",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 5,
-      "followerCount": null
-    },
-    {
-      "handle": "itsnaomipierre",
-      "displayName": "itsnaomipierre",
-      "videoUrl": "https://www.tiktok.com/@itsnaomipierre/video/7720395832314334477",
-      "caption": "i swear i\u2019ll release it once it blows up #singersongwriter #originalsong #breakup #dating",
-      "views": 104300,
-      "baselineAvg": 35400.2,
-      "multiple": 2.95,
-      "genre": "singer songwriter",
-      "market": "US",
-      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 5,
+      "postedDaysAgo": 1,
       "followerCount": null
     },
     {
@@ -36,13 +22,13 @@
       "displayName": "SANMU \u7f57\u4e09\u6728",
       "videoUrl": "https://www.tiktok.com/@sanmu_law/video/7720932897498123541",
       "caption": "How far has my voice traveled? Tell me which country you\u2019re listening from.  #Shange #ChineseMusic #OriginalSong #FolkMusic #SANMU",
-      "views": 83000,
-      "baselineAvg": 42000.0,
-      "multiple": 1.98,
+      "views": 106400,
+      "baselineAvg": 55666.7,
+      "multiple": 1.91,
       "genre": "folk",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 4,
+      "postedDaysAgo": 5,
       "followerCount": null
     }
   ]
