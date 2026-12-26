@@ -1,21 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:10:14.847337+00:00",
+  "generatedAt": "2026-12-26T17:55:44.484205+00:00",
   "marketScope": "US",
-  "count": 1,
-  "artists": [
-    {
-      "handle": "kkklmk678",
-      "displayName": "kkklmk678",
-      "videoUrl": "https://www.tiktok.com/@kkklmk678/video/7722440059156303134",
-      "caption": "\ud83c\udfb8 Sweet - Love Is Like Oxygen (1978) | Written During Band Turmoil. Oxygen as a Metaphor for Love. The Pinnacle of 1970s Glam Rock. Facing internal division and personal struggles in 1977, Sweet crafted an ambitious 8-minute progressive rock masterpiece blending hard-rock riffs with lush synth arrangements. Comparing love to the essential air we breathe, Brian Connolly\u2019s emotional vocals delivered a unforgettable performance despite his declining health. It became an international Top 10 smash in both the US and UK, standing as the classic original lineup\u2019s ultimate musical legacy. \u26a0\ufe0f This video is created for educational and storytelling purposes. #Sweet #LoveIsLikeOxygen #AndyScott #BrianConnolly #GlamRock",
-      "views": 83500,
-      "baselineAvg": 22000.0,
-      "multiple": 3.8,
-      "genre": "rock",
-      "market": "US",
-      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 2,
-      "followerCount": null
-    }
-  ]
+  "count": 0,
+  "artists": []
 }
