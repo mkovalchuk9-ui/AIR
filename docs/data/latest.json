@@ -1,20 +1,34 @@
 {
-  "generatedAt": "2026-12-27T18:20:33.559314+00:00",
+  "generatedAt": "2026-12-28T23:09:27.790402+00:00",
   "marketScope": "US",
-  "count": 1,
+  "count": 2,
   "artists": [
     {
-      "handle": "noah.toprak",
-      "displayName": "noah.toprak",
-      "videoUrl": "https://www.tiktok.com/@noah.toprak/video/7722306542921469214",
-      "caption": "New song \ud83d\ude42\u200d\u2195\ufe0f  #original #singer #songwriter #singersongwriter #guitar",
-      "views": 610500,
-      "baselineAvg": 246500.0,
-      "multiple": 2.48,
-      "genre": "singer songwriter",
+      "handle": "ydnmelvin",
+      "displayName": "\ud835\udd1f\ud835\udd2f\ud835\udd1e\ud835\udd36\ud835\udd21\ud835\udd22\ud835\udd2b \ud835\udd2a\ud835\udd22\ud835\udd29\ud835\udd33\ud835\udd26\ud835\udd2b",
+      "videoUrl": "https://www.tiktok.com/@ydnmelvin/video/7723363418077433110",
+      "caption": "Music has always been my way of telling stories I couldn\u2019t put into words. I\u2019m Brayden Melvin, and this is what I do.\ud83d\udda4#BraydenMelvin #newartist #indierocktiktok #alternative #singersongwriter",
+      "views": 39400,
+      "baselineAvg": 17900.0,
+      "multiple": 2.2,
+      "genre": "alternative",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 4,
+      "postedDaysAgo": 3,
+      "followerCount": null
+    },
+    {
+      "handle": "vindicated.band",
+      "displayName": "vindicated.band",
+      "videoUrl": "https://www.tiktok.com/@vindicated.band/video/7723725323610656014",
+      "caption": "In 1986, legendary Australian rock band AC/DC provided the electrifying soundtrack for Stephen King's cult classic Maximum Overdrive. The film's signature song, \u201cWho Made Who,\u201d was written specifically for the movie, perfectly capturing its chaotic premise of machines coming to life and turning against humanity. King, a massive AC/DC fan, personally selected the band to supply the music for what would become his first and only directorial effort. The accompanying soundtrack album, Who Made Who, featured a combination of new material and classic AC/DC hits, including \u201cHells Bells,\u201d \u201cYou Shook Me All Night Long,\u201d and \u201cFor Those About to Rock (We Salute You).\u201d Although the movie received mixed reactions and negative reviews upon release, it eventually developed a loyal cult following. The soundtrack became a commercial success in its own right, cementing an unforgettable connection between heavy rock, killer trucks and 1980s horror cinema. #ACDC #MaximumOverdrive #WhoMadeWho #StephenKing #ClassicRock",
+      "views": 95300,
+      "baselineAvg": 45400.0,
+      "multiple": 2.1,
+      "genre": "rock",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 2,
       "followerCount": null
     }
   ]
