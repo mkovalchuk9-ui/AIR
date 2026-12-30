@@ -1,34 +1,20 @@
 {
-  "generatedAt": "2026-12-29T20:36:05.602437+00:00",
+  "generatedAt": "2026-12-30T23:36:14.158705+00:00",
   "marketScope": "US",
-  "count": 2,
+  "count": 1,
   "artists": [
     {
-      "handle": "joemichaels__",
-      "displayName": "Joe Michaels",
-      "videoUrl": "https://www.tiktok.com/@joemichaels__/video/7723390816609160462",
-      "caption": "Hi how are you? \ud83d\ude0a\ud83e\udef6 How Long out now \ud83d\udc9b #originalmusic #newmusic #singersongwriter",
-      "views": 151500,
-      "baselineAvg": 10100.0,
-      "multiple": 15.0,
+      "handle": "mikalsabellamusic",
+      "displayName": "mikal sabella",
+      "videoUrl": "https://www.tiktok.com/@mikalsabellamusic/video/7724653705663909150",
+      "caption": "!! #singersongwriter #originalsong",
+      "views": 47000,
+      "baselineAvg": 23500.0,
+      "multiple": 2.0,
       "genre": "singer songwriter",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 3,
-      "followerCount": null
-    },
-    {
-      "handle": "joemichaels__",
-      "displayName": "Joe Michaels",
-      "videoUrl": "https://www.tiktok.com/@joemichaels__/video/7724083233381436702",
-      "caption": "Much love!! \ud83e\udef6 How Long? Out now \ud83d\ude0a\ud83d\ude4c #originalmusic #newmusic #singersongwriter",
-      "views": 22800,
-      "baselineAvg": 10100.0,
-      "multiple": 2.26,
-      "genre": "singer songwriter",
-      "market": "US",
-      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 2,
+      "postedDaysAgo": 1,
       "followerCount": null
     }
   ]
