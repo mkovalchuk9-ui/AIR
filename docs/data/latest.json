@@ -1,21 +1,35 @@
 {
-  "generatedAt": "2026-12-30T23:36:14.158705+00:00",
+  "generatedAt": "2026-12-31T20:21:58.556986+00:00",
   "marketScope": "US",
-  "count": 1,
+  "count": 2,
   "artists": [
     {
-      "handle": "mikalsabellamusic",
-      "displayName": "mikal sabella",
-      "videoUrl": "https://www.tiktok.com/@mikalsabellamusic/video/7724653705663909150",
-      "caption": "!! #singersongwriter #originalsong",
-      "views": 47000,
-      "baselineAvg": 23500.0,
-      "multiple": 2.0,
+      "handle": "joemichaels__",
+      "displayName": "Joe Michaels",
+      "videoUrl": "https://www.tiktok.com/@joemichaels__/video/7723390816609160462",
+      "caption": "Hi how are you? \ud83d\ude0a\ud83e\udef6 How Long out now \ud83d\udc9b #originalmusic #newmusic #singersongwriter",
+      "views": 163100,
+      "baselineAvg": 43720.0,
+      "multiple": 3.73,
       "genre": "singer songwriter",
       "market": "US",
       "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
-      "postedDaysAgo": 1,
-      "followerCount": null
+      "postedDaysAgo": 5,
+      "followerCount": 6048
+    },
+    {
+      "handle": "rettmadison",
+      "displayName": "Rett Madison",
+      "videoUrl": "https://www.tiktok.com/@rettmadison/video/7724047464986168607",
+      "caption": "this is \u201cEleven Wednesdays\u201d. I originally recorded this song as a ballad, but maybe one day I\u2019ll release a remix #singersongwriter #originalsong #indiemusic #indiefolk #singer",
+      "views": 92600,
+      "baselineAvg": 42047.0,
+      "multiple": 2.2,
+      "genre": "singer songwriter",
+      "market": "US",
+      "unsignedConfidence": "unclear (no explicit bio signal \u2014 spot check)",
+      "postedDaysAgo": 4,
+      "followerCount": 71100
     }
   ]
 }
